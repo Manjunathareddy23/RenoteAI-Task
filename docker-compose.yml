@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  renote-ai-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: renote-ai-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./renote_ai.db
+      - SECRET_KEY=your-super-secret-key-change-this-in-production
+      - GROQ_API_KEY=${GROQ_API_KEY}
+    volumes:
+      - ./uploads:/app/uploads
+      - ./renote_ai.db:/app/renote_ai.db
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+    environment:
+      - PYTHONUNBUFFERED=1
