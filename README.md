@@ -359,10 +359,5 @@ renote-ai/
 - Use smaller embedding model
 - Process documents asynchronously
 
-## License
 
-MIT
 
-## Contact
-
-For questions or issues, please open an issue on the GitHub repository.
