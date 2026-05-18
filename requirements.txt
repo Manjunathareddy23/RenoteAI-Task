@@ -1,0 +1,32 @@
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17       # multipart/form-data (file upload)
+slowapi==0.1.9                 # Rate limiting for FastAPI
+
+# ── Data validation & settings ────────────────────────────────────────────────
+pydantic==2.10.3
+pydantic[email]==2.10.3        # EmailStr support
+pydantic-settings==2.6.1
+
+
+# ── Database ──────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.36
+
+# ── Auth ──────────────────────────────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# ── Document parsing ──────────────────────────────────────────────────────────
+pdfplumber==0.11.4
+
+# ── Text splitting ────────────────────────────────────────────────────────────
+langchain-text-splitters==0.3.3
+
+# ── Embeddings & vector store ─────────────────────────────────────────────────
+sentence-transformers==3.3.1
+faiss-cpu==1.9.0
+numpy==1.26.4
+
+# ── LLM (Groq) ────────────────────────────────────────────────────────────────
+groq==0.12.0
